@@ -12,14 +12,12 @@ A necessidade de centralizar projetos acadêmicos e técnicos em uma plataforma 
 Desenvolver o meu primeiro portfólio profissional, atuando como o projeto prático final para a consolidação dos conhecimentos em gestão e documentação. O projeto visa formalizar as competências adquiridas durante o curso, utilizando a elaboração do Termo de Abertura do Projeto (TAP) e demais artefatos técnicos como evidência de domínio em metodologias de organização e planejamento.
 
 # Equipe do Projeto
-Nome:
-Sthefany da Silva Carmo Correia
+Nome: Sthefany da Silva Carmo Correia
 
-Responsabilidades:
-Criadora do Projeto
+Responsabilidades: Criadora do Projeto
 
-Nível de Autoridade:
-Alto
+Nível de Autoridade: Alto
+
 
 Principais Requisitos
 
