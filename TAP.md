@@ -19,7 +19,7 @@ Responsabilidades: Criadora do Projeto
 Nível de Autoridade: Alto
 
 
-Principais Requisitos
+# Descrição e Principais Requisitos
 
 - Seção "Sobre Mim" com trajetória profissional.
 - Conhecimentos que adquiriu no curso e ferramentas que possui domínio. 
