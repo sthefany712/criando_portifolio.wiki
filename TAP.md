@@ -31,3 +31,10 @@ Restrições
 - Prazo: A primeira versão funcional (MVP) deve estar publicada até [insira sua data].
 - Tecnologia: Uso obrigatório de HTML5, CSS3 e JavaScript puro (ou a biblioteca que você estiver usando).
 - Responsividade: O layout deve ser obrigatoriamente adaptável para dispositivos móveis (Mobile First).
+
+Entregáveis
+- Wiki (TAP)
+- Criar Projeto
+- Criar as Issues e Milestones 
+- Criar o HTML/Markdown
+- Deploy Github Pages
