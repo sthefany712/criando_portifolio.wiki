@@ -18,6 +18,10 @@ Responsabilidades: Criadora do Projeto
 
 Nível de Autoridade: Alto
 
+# Gerente do Projeto: Yuri da Silva 
+
+# Patrocinador: Yuri da Silva
+
 
 # Descrição e Principais Requisitos
 
