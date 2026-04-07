@@ -45,6 +45,7 @@ Restrições
 
 # Riscos
 - Deixar de seguir a ordem de entrega, como por exemplo, deixar de inicializar com a TAP e já pular para a codificação.
+
 - Curva de Aprendizado: Dificuldade técnica em implementar funcionalidades específicas, podendo atrasar o cronograma.
 
 * *  Mitigação: Consultar documentações oficiais e comunidades (Stack Overflow/MDN) diariamente.
