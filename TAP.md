@@ -6,3 +6,17 @@ O objetivo deste projeto é desenvolver o meu primeiro portfólio profissional, 
 
 # Justificativa do Projeto
 A necessidade de centralizar projetos acadêmicos e técnicos em uma plataforma vitrine para facilitar a entrada no mercado de trabalho e aplicar as boas práticas de gestão de projetos aprendidas.
+
+# Descrição do Projeto e principais requisitos
+
+Desenvolver o meu primeiro portfólio profissional, atuando como o projeto prático final para a consolidação dos conhecimentos em gestão e documentação. O projeto visa formalizar as competências adquiridas durante o curso, utilizando a elaboração do Termo de Abertura do Projeto (TAP) e demais artefatos técnicos como evidência de domínio em metodologias de organização e planejamento.
+
+Principais Requisitos:
+
+- Seção "Sobre Mim" com trajetória profissional.
+- Conhecimentos que adquiriu no curso e ferramentas que possui domínio. 
+- Exposição de projetos com descrição técnica, ferramentas utilizadas e resultados.
+
+- Formulário de contato ou links para redes sociais (LinkedIn/GitHub).
+
+- Documentação técnica (como este próprio TAP) e o acesso aos projetos expostos no site.
