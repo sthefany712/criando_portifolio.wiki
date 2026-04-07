@@ -32,7 +32,7 @@ Restrições
 - Tecnologia: Uso obrigatório de HTML5, CSS3 e JavaScript puro (ou a biblioteca que você estiver usando).
 - Responsividade: O layout deve ser obrigatoriamente adaptável para dispositivos móveis (Mobile First).
 
-Entregáveis
+# Entregáveis
 - Wiki (TAP)
 - Criar Projeto
 - Criar as Issues e Milestones 
