@@ -48,11 +48,11 @@ Restrições
 
 - Curva de Aprendizado: Dificuldade técnica em implementar funcionalidades específicas, podendo atrasar o cronograma.
 
-- Mitigação: Consultar documentações oficiais e comunidades (Stack Overflow/MDN) diariamente.
+* Mitigação: Consultar documentações oficiais e comunidades (Stack Overflow/MDN) diariamente.
 
 - Escopo Excessivo: Adicionar funcionalidades extras que impeçam a entrega do MVP no prazo definido.
 
-* * Mitigação: Priorizar o essencial e listar melhorias futuras em uma seção de "Backlog".
+* Mitigação: Priorizar o essencial e listar melhorias futuras em uma seção de "Backlog".
 
 Indisponibilidade de APIs: Falha em serviços de terceiros (ex: API do GitHub) que alimentam os dados do portfólio.
 
