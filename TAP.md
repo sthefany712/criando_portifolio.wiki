@@ -18,3 +18,16 @@ Principais Requisitos:
 - Exposição de projetos com descrição técnica, ferramentas utilizadas e resultados.
 - Formulário de contato ou links para redes sociais (LinkedIn/GitHub).
 - Documentação técnica (como este próprio TAP) e o acesso aos projetos expostos no site.
+
+# Premissas e Restrições
+
+Premissas
+- Infraestrutura: Estabilidade do GitHub Pages/Vercel e APIs externas para o funcionamento do site.
+- Conteúdo: Disponibilidade prévia de descrições, imagens e links dos projetos a serem exibidos.
+- Navegação: Compatibilidade total com as versões mais recentes dos navegadores Chrome, Firefox e Edge.
+
+Restrições
+- Custo: O projeto deve ter custo zero, utilizando apenas ferramentas e hospedagens gratuitas.
+- Prazo: A primeira versão funcional (MVP) deve estar publicada até [insira sua data].
+- Tecnologia: Uso obrigatório de HTML5, CSS3 e JavaScript puro (ou a biblioteca que você estiver usando).
+- Responsividade: O layout deve ser obrigatoriamente adaptável para dispositivos móveis (Mobile First).
