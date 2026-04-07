@@ -44,8 +44,7 @@ Restrições
 - Portifólio 14/04/2026
 
 # Riscos
-- Não realizar as entregas na ordem prevista, como por exemplo, deixar de fazer a TAP primeiro
-
+- Deixar de seguir a ordem de entrega, como por exemplo, deixar de inicializar com a TAP e já pular para a codificação.
 - Curva de Aprendizado: Dificuldade técnica em implementar funcionalidades específicas, podendo atrasar o cronograma.
 
 * *  Mitigação: Consultar documentações oficiais e comunidades (Stack Overflow/MDN) diariamente.
