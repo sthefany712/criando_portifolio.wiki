@@ -48,20 +48,20 @@ Restrições
 
 - Curva de Aprendizado: Dificuldade técnica em implementar funcionalidades específicas, podendo atrasar o cronograma.
 
-* Mitigação: Consultar documentações oficiais e comunidades (Stack Overflow/MDN) diariamente.
+* *  Mitigação: Consultar documentações oficiais e comunidades (Stack Overflow/MDN) diariamente.
 
 - Escopo Excessivo: Adicionar funcionalidades extras que impeçam a entrega do MVP no prazo definido.
 
-* Mitigação: Priorizar o essencial e listar melhorias futuras em uma seção de "Backlog".
+* * Mitigação: Priorizar o essencial e listar melhorias futuras em uma seção de "Backlog".
 
-Indisponibilidade de APIs: Falha em serviços de terceiros (ex: API do GitHub) que alimentam os dados do portfólio.
+- Indisponibilidade de APIs: Falha em serviços de terceiros (ex: API do GitHub) que alimentam os dados do portfólio.
 
-Mitigação: Implementar tratamentos de erro e estados de loading ou dados estáticos de backup.
+* * Mitigação: Implementar tratamentos de erro e estados de loading ou dados estáticos de backup.
 
-Baixa Performance: Imagens pesadas ou código não otimizado afetando o carregamento em dispositivos móveis.
+- Baixa Performance: Imagens pesadas ou código não otimizado afetando o carregamento em dispositivos móveis.
 
-Mitigação: Otimizar o tamanho das imagens e realizar testes periódicos no PageSpeed Insights.
+* * Mitigação: Otimizar o tamanho das imagens e realizar testes periódicos no PageSpeed Insights.
 
-Conflitos de Versão: Erros ao subir atualizações que podem quebrar o site em produção.
+- Conflitos de Versão: Erros ao subir atualizações que podem quebrar o site em produção.
 
-Mitigação: Utilizar branches separadas para novas funcionalidades e testar localmente antes do merge.
+* * Mitigação: Utilizar branches separadas para novas funcionalidades e testar localmente antes do merge.
