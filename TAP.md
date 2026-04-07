@@ -38,3 +38,7 @@ Restrições
 - Criar as Issues e Milestones 
 - Criar o HTML/Markdown
 - Deploy Github Pages
+
+# Marcos
+- Termo de Abertura do Projeto (TAP)  07/04/2026
+- Portifólio 14/04/2026
