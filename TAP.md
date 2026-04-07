@@ -16,7 +16,5 @@ Principais Requisitos:
 - Seção "Sobre Mim" com trajetória profissional.
 - Conhecimentos que adquiriu no curso e ferramentas que possui domínio. 
 - Exposição de projetos com descrição técnica, ferramentas utilizadas e resultados.
-
 - Formulário de contato ou links para redes sociais (LinkedIn/GitHub).
-
 - Documentação técnica (como este próprio TAP) e o acesso aos projetos expostos no site.
