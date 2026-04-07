@@ -65,3 +65,28 @@ Restrições
 - Conflitos de Versão: Erros ao subir atualizações que podem quebrar o site em produção.
 
 * * Mitigação: Utilizar branches separadas para novas funcionalidades e testar localmente antes do merge.
+
+# Fluxo de Caixa do Projeto
+
+Como o projeto utiliza exclusivamente ferramentas open-source e camadas gratuitas, o fluxo financeiro é nominalmente zero, sendo focado em Horas de Desenvolvimento.
+
+Entradas (Aportes):
+
+Investimento de Tempo: Previsão de 5 horas totais dedicadas ao projeto.
+
+Capacitação: Aplicação de conhecimentos adquiridos em cursos (valorização de ativos intelectuais).
+
+Saídas (Custos Evitados):
+
+Hospedagem: R$ 0,00 (Utilizando GitHub Pages / Vercel).
+
+Domínio: R$ 0,00 (Utilizando subdomínio gratuito).
+
+Ferramentas de Design: R$ 0,00 (Utilizando Figma - Plano Free).
+
+IDE/Editor: R$ 0,00 (Utilizando VS Code).
+
+Saldo Final:
+
+O projeto encerra com custo financeiro de R$ 0,00, gerando um ativo digital (portfólio) para prospecção de oportunidades profissionais.
+
