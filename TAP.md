@@ -52,8 +52,7 @@ Restrições
 - Deploy Github Pages
 
 # Marcos
-- Termo de Abertura do Projeto (TAP)  07/04/2026
-- Portifólio 14/04/2026
+- Aprovação do Termo de Abertura do Projeto (TAP) - 07/04/2026
 
 # Riscos
 - Deixar de seguir a ordem de entrega, como por exemplo, deixar de inicializar com a TAP e já pular para a codificação.
@@ -82,23 +81,12 @@ Restrições
 
 Como o projeto utiliza exclusivamente ferramentas open-source e camadas gratuitas, o fluxo financeiro é nominalmente zero, sendo focado em Horas de Desenvolvimento.
 
-Entradas (Aportes):
+### valor total do projeto: 310R$
 
-Investimento de Tempo: Previsão de 5 horas totais dedicadas ao projeto.
+* Full stack (Atuando também na gestão do própria gestão do projeto) - Valor da hora: 25,00 - 10 Horas de trabalho (Total 250R$)
+* Contingência: 60R$
 
-Capacitação: Aplicação de conhecimentos adquiridos em cursos (valorização de ativos intelectuais).
+* Investimento de Tempo: Previsão de 10 horas totais dedicadas ao projeto e contingência de 20%.
 
-Saídas (Custos Evitados):
 
-Hospedagem: R$ 0,00 (Utilizando GitHub Pages / Vercel).
-
-Domínio: R$ 0,00 (Utilizando subdomínio gratuito).
-
-Ferramentas de Design: R$ 0,00 (Utilizando Figma - Plano Free).
-
-IDE/Editor: R$ 0,00 (Utilizando VS Code).
-
-Saldo Final:
-
-O projeto encerra com custo financeiro de R$ 0,00, gerando um ativo digital (portfólio) para prospecção de oportunidades profissionais.
 
