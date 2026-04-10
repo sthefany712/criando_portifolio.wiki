@@ -83,7 +83,8 @@ Como o projeto utiliza exclusivamente ferramentas open-source e camadas gratuita
 
 ### Valor Total do Projeto: 310R$
 
-* Full stack (Atuando também na gestão do própria gestão do projeto) - Valor da hora: 25,00 - 10 Horas de trabalho (Total 250R$)
+* Full stack (Atuando também na gestão do próprio projeto) - Valor da hora: 25,00 - 10 Horas de trabalho (Total 250R$)
+
 * Contingência: 60R$
 
 * Investimento de Tempo: Previsão de 10 horas totais dedicadas ao projeto e contingência de 20%.
