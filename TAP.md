@@ -81,7 +81,7 @@ Restrições
 
 Como o projeto utiliza exclusivamente ferramentas open-source e camadas gratuitas, o fluxo financeiro é nominalmente zero, sendo focado em Horas de Desenvolvimento.
 
-### valor total do projeto: 310R$
+### Valor Total do Projeto: 310R$
 
 * Full stack (Atuando também na gestão do própria gestão do projeto) - Valor da hora: 25,00 - 10 Horas de trabalho (Total 250R$)
 * Contingência: 60R$
