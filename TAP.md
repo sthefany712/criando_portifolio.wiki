@@ -51,7 +51,7 @@ Restrições
 - Deploy Github Pages
 
 # Marcos
-- Aprovação do Termo de Abertura do Projeto (TAP) - 07/04/2026
+- Aprovação do Termo de Abertura do Projeto (TAP) - 11/04/2026
 
 # Riscos
 - Deixar de seguir a ordem de entrega, como por exemplo, deixar de inicializar com a TAP e já pular para a codificação.
