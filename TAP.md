@@ -22,7 +22,6 @@ Nível de Autoridade: Alto
 
 # Patrocinador: Yuri da Silva
 
-
 # Descrição e Principais Requisitos
 
 - Seção "Sobre Mim" com trajetória profissional.
