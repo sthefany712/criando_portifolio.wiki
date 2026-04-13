@@ -59,10 +59,10 @@ Restrições
  * * Mitigação: Consulta a documentações e materiais de apoio.
 
 * Adição de funcionalidades pode atrasar a entrega do MVP.
-Mitigação: Foco no essencial e organização do backlog.
+* * Mitigação: Foco no essencial e organização do backlog.
 
 * Falhas externas ou baixa otimização podem afetar o funcionamento.
-Mitigação: Tratamento de erros e otimização básica.
+* * Mitigação: Tratamento de erros e otimização básica.
 
 
 # Fluxo de Caixa do Projeto
