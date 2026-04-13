@@ -11,6 +11,19 @@ A necessidade de centralizar projetos acadêmicos e técnicos em uma plataforma 
 
 Desenvolver o meu primeiro portfólio profissional, atuando como o projeto prático final para a consolidação dos conhecimentos em gestão e documentação. O projeto visa formalizar as competências adquiridas durante o curso, utilizando a elaboração do Termo de Abertura do Projeto (TAP) e demais artefatos técnicos como evidência de domínio em metodologias de organização e planejamento.
 
+### Funcionais:
+
+- Exibir lista de projetos
+- Mostrar informações pessoais
+- Formulário de contato
+- Navegação entre páginas
+
+### Não funcionais:
+
+- Ser responsivo 
+- Carregamento rápido
+- Interface intuitiva
+
 # Equipe do Projeto
 Nome: Sthefany da Silva Carmo Correia
 
@@ -21,14 +34,6 @@ Nível de Autoridade: Alto
 # Gerente do Projeto: Yuri da Silva 
 
 # Patrocinador: Yuri da Silva
-
-# Descrição e Principais Requisitos
-
-- Seção "Sobre Mim" com trajetória profissional.
-- Conhecimentos que adquiriu no curso e ferramentas que possui domínio. 
-- Exposição de projetos com descrição técnica, ferramentas utilizadas e resultados.
-- Formulário de contato ou links para redes sociais (LinkedIn/GitHub).
-- Documentação técnica (como este próprio TAP) e o acesso aos projetos expostos no site.
 
 # Premissas e Restrições
 
