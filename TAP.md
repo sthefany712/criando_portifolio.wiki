@@ -56,7 +56,7 @@ Restrições
 # Riscos
 
 * Dificuldade em implementar funcionalidades pode impactar o prazo.
-Mitigação: Consulta a documentações e materiais de apoio.
+** Mitigação: Consulta a documentações e materiais de apoio.
 
 * Adição de funcionalidades pode atrasar a entrega do MVP.
 Mitigação: Foco no essencial e organização do backlog.
